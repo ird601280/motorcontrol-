@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!--HEADER-->
+
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <!-- Required meta tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
+    
+    <link rel="shortcut icon" type="x-icon" href="../static/sinplogo.ico">
+    <script src="https://kit.fontawesome.com/4a3b60632f.js" crossorigin="anonymous"></script>
+  
+    <title>PLATFORM POSITION - FRENA</title>
+  
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+
+    <!--STYLE-->
+
+    <style>
+        * {
+            box-sizing: border-box;
+          }
+        .value
+            {
+                color: #F75D59;
+               
+            }   
+        .footerBottom{
+            background-color: orange;
+            text-align: center;
+            padding: 1px;
+        }
+        .column{
+            flex: 1;
+            margin: 0 5px;
+            padding: 8px;
+            background-color: red;
+            border: 1px solid #4CAF50;
+            box-shadow:0 2px 5px rgba(0, 0, 0, 0.1) ;
+
+        }
+        .column1{
+            background-color: #733635 ;
+            border: 1px solid #a3da0e;
+            width:700px;
+        }
+        .column2{
+            background-color: #2F539B;
+            border: 1px solid #af4c8e;
+            vertical-align: middle;
+            width:700px;
+        }
+        .column3{
+            background-color: #583759;
+            border: 1px solid #DE3163;
+            width:700px;
+        }
+        input[type=submit] {
+            background-color: #17de0b;
+            border: none;
+            color: white;
+            padding: 16px 32px;
+            text-decoration: none;
+            margin: 4px 2px;
+            cursor: pointer;
+            font-size: larger;
+            border-radius: 20px;
+        }
+        input[type=submit]:hover{
+            background-color: #f44336;
+            color: white;
+        }
+        .button{
+            background-color: #ff932f;
+            border: none;
+            color: white;
+            padding: 16px 32px;
+            text-decoration: none;
+            margin: 4px 2px;
+            cursor: pointer;
+            font-size: larger;
+            border-radius: 20px;
+        }
+        .button:hover {
+            background-color: #f44336;
+            color: white;
+        }
+        optgroup{font-size: 20px;}       
+        @media screen and (max-width: 600px) {
+        .column {
+            width: 100%;
+        }
+        }
+          
+    </style>
+
+</head>
+
+<!--BODY Page -->
+
+<body width="100%" height ="100%" style="background-color: white;">
+
+<!-- HEADER TABLE LOGO &  PAGE TITLE-->
+
+    <table style="width: 100%; height: 2px; table-layout: fixed;">
+        <tr>
+            <td style="width: 70px; height: 70px;" ><img src="../static/sinplogoAAA.png" title="Sinp" style="width: auto; height: 70px;"></td>
+            <td style="width: 140px; height: 70px;" ><img src="../static/azadikaamrit-removebg-preview.png" title="Sinp" style="width: auto; height: 70px;"></td>
+            <td style="width: auto; height: 70px; text-align: center"><h2 style="font-family: Helvetica; font-size: 1.7em ; color: #0020C2">Facility for Research in Experimental Nuclear Astrophysics</h2><em><h3 style="font-family: Helvetica; font-size: 1.2em ; color: #008000" class="double"> FRENA - PLATFORM PORTAL</h3></em></td>
+            <td style="width: 125px; height: 70px;" ><img src="../static/frenalogo-removebg-preview.png" title="Sinp" style="width: auto; height: 70px;"></td>
+            <td style="width: 70px; height: 70px;" ><img src="../static/DAEOLOGOAAA.png" title="Sinp" style="width: auto; height: 70px;"></td>
+        </tr>
+    </table>
+
+    <!--CLOSING HEADER TABLE-->
+
+<table style="width: 100%; height: 1px; background-color: #F535AA"> </table>    <!--LINE TO SEPERATE HEADER BODY-->
+<table style="width: 100%; height: 1px; background-color: #F778A1"> </table>    <!--LINE TO SEPERATE HEADER BODY-->
+<table style="width: 100%; height: 1px; background-color: #FA2A55"> </table>    <!--LINE TO SEPERATE HEADER BODY-->
+
+
+<!--PLATFORM PICTURE-->
+
+<table style="width: 100%; font-family: Helvetica; height: 100%; font-size: 1.4em ; border-collapse: collapse; table-layout: fixed;">
+
+    <tr>
+        <td  style= "border: 2px double #B041FF; vertical-align : top; width: 50%; height: 345px;">
+            
+            <table style="width: 100%; font-family: Helvetica; height: 100px; font-size: 1em ; color: #348781; table-layout: fixed; border-collapse: collapse;">
+                
+                <tr>
+                    <td colspan="3" align="center" width="100%" id="one">
+                        <em><u>PLATFORM REPRESENTATION</u></em>
+                    </td>
+                </tr>
+                <center><img src="../static/Picture3.png" width="500" height="500" title="PLATFORM PICTURE"></center>
+
+
+            </table>
+        </td>
+        <!--RIGHT SIDE PLATFORM CONTROL COLUMN-->
+            <td colspan="2" style="width: 50%; height: 345px; border: 2px double #B041FF;">
+            <table style =" width: 100%; font-family: Helvetica; height: 345px; font-size: 25px ;  border-collapse: collapse; table-layout: fixed; color: white">
+                    
+
+                <center><img src="../static/platform99.jpg" width="auto" height="200"  title="PLATFORM PICTURE"></center>
+                
+                <!--CURRENT POSITION COLUMN -->
+                    
+                    <br>
+                    <!-- INITIALIZE COLUMN -->
+                    <tr>  
+                        <td colspan="3" align="center" width="100%" >
+                          
+                              <div class="column column1">
+                                    <form action ="/initialize"  method = "post">
+                                        <button class="button" type="submit" ><i class="fa-solid fa-circle-play" style="color: #075ae9;"></i> INITIALIZE</button>
+                                    </form>
+                                </div>
+                        </td>
+
+                    </tr>
+                    <tr>
+                    <td colspan="3" align="center" width="100%" >
+                        <div class="column column2">
+                    
+                            <center>
+                                <label>
+                                    <bold><i class="fa-solid fa-gears" style="color: #dfce11;"></i> CURRENT PLATFORM POSITION: {{pin_pos}}</bold>
+                                </label>
+                            </center>
+                        </div>
+                    
+                    </td>
+                    </tr>
+                    <!--TARGET POSITION COLUMN -->
+                    <tr>
+                        <td colspan="3" align="center" width="100%">
+                            <div class="column column3">
+                            <form action='/move_platform' method='post'>
+                                <CENTER>
+                                        <label><i class="fa-solid fa-gear " style="color: #10eeab;"></i> TARGET PLATFORM POSITION</label>
+                                            <select id="motorposition"  width="auto" name="motorposition" required ><optgroup>
+                                                <option value="0" style="color: black" >Start Pos</option>
+                                                <option value="1" style="color: black" >Pos 1 - 0' Deg</option>
+                                                <option value="2" style="color: black">Pos 2 - 15' Deg</option>
+                                                <option value="3" style="color: black">Pos 3 - 30' Deg</option>
+                                                <option value="4" style="color: black">Pos 4 - 45' Deg</option>
+                                                <option value="5" style="color: black">Pos 5 - 60' Deg</option>
+                                                <option value="6" style="color: black">Pos 6 - 75' Deg</option>
+                                                <option value="7" style="color: black">Pos 7 - 90' Deg</option>
+                                                <option value="8" style="color: black">Pos 8 - 105' Deg</option>
+                                                <option value="9" style="color: black">Pos 9 - 120' Deg</option>
+                                                <option value="10" style="color: black">End Pos</option>
+                                                
+                                            </optgroup>
+ 
+                                            </select>
+                                            <br>
+                                            <br>
+                                            <input type="submit" value="START MOVEMENT" >
+                                </center>
+                    
+                                                   
+                            </form>
+                            </div>
+                        </td>
+                      </tr>
+                      <tr >  
+                        <td colspan="3" align="center" width="100%"  >
+                          
+                              <div class="column column5">
+                                    <form action ="/stop"  method = "POST">
+                                        <button class="button" type="submit" ><i class="fa-solid fa-triangle-exclamation" style="color: #ec1b04;"></i> EMERGENCY STOP <i class="fa-solid fa-triangle-exclamation" style="color: #ec1b04;"></i></button>
+                                    </form>
+                                </div>
+                        </td>
+
+                    </tr>
+
+            </table>
+    </tr>
+
+    
+    </td>
+
+</table>
+
+<!-- END OF RIGHT SIDE TABLE -->
+
+<!-- EMERGENCY CONTACTS TABLE -->
+
+<table style =" width: 100%;  font-family: Helvetica; font-size: 20px ; border: 1px solid #F9BD3D; border-collapse: collapse;  background-color: rgb(221, 220, 219); text-decoration: #0020C2;">
+    <tr>
+      
+        <td align="center">
+            <span class="value">Emergency Contacts:</span> &nbsp &nbsp
+            <span class="header">HPU:</span> <span class="value">4670/4671</span> &nbsp
+            <span class="header">Fire:</span> <span class="value">4004</span>&nbsp
+            <span class="header">Security:</span> <span class="value">4000/4001/4002</span> &nbsp
+            <span class="header">Electrical:</span><span class="value"> 1124 </span>&nbsp
+            <span class="header">AC Maintenance:</span><span class="value"> 4031</span>
+       </td>  
+             
+    
+    </tr>
+</table> 
+
+<!-- FOOTER -->
+
+<footer>
+    from flask import Flask, render_template, jsonify, request
+    import RPi.GPIO as GPIO
+    import time
+    import os
+    from time import sleep
+    GPIO.setwarnings(False)
+    GPIO.setmode(GPIO.BCM)
+    
+    ## GLOBAL VATIABLES##
+    
+    current_pos =0
+    frequency = 400  # 1 kHz
+    duty_cycle = 0.5  # 50% duty cycle
+    direction = 0
+    period = 1 / frequency
+    pulse_width = period * duty_cycle
+    target_position= 0
+    
+    
+    gpio_motor_clock= 18
+    gpio_motor_dir= 23
+    gpio_sensor_activ = 14
+    GPIO.setup(gpio_motor_clock, GPIO.OUT)
+    GPIO.setup(gpio_motor_dir, GPIO.OUT)
+    GPIO.setup(gpio_sensor_activ, GPIO.OUT)
+    
+    
+    # Define the GPIO pin you want to readback sensor position
+    plat_pos = ['START POS','0 DEG','15 DEG','30 DEG','45 DEG','60 DEG','75 DEG','90 DEG','105 DEG','120 DEG','END POS']
+    gpio_sense_in = [6,4,17,27,22,10,9,11,0,5,13]
+    
+    app = Flask(__name__)
+    
+    #Main program
+    
+    @app.route('/')
+    def index():
+        # Read the status of GPIO pins
+        global current_pos
+        current_pos='No Position'
+        count= 0
+        GPIO.output(gpio_sensor_activ,0)
+        for pin in gpio_sense_in:
+            GPIO.setup(pin, GPIO.OUT)
+            GPIO.output(pin, 0)
+            
+            GPIO.setup(pin, GPIO.IN)
+            state = GPIO.input(pin)
+            if state== GPIO.HIGH : 
+                current_pos = (count)
+                return render_template('index.html', pin_pos= plat_pos[current_pos])
+            count= count+1
+        time.sleep(0.8)    
+        return render_template('index.html', pin_pos= 'No Position')
+    
+    # Initialize condition
+    
+    @app.route('/initialize', methods=['GET','POST'])
+    def initialize():
+        global current_pos
+        #Activate the target sensor relay
+        GPIO.output(gpio_sensor_activ,0)
+        
+        current_pos='No Position'
+        count= 0
+        
+        for pin in gpio_sense_in:
+            
+            GPIO.setup(pin, GPIO.OUT)
+            GPIO.output(pin, 0)
+            GPIO.setup(pin, GPIO.IN)
+            
+            state = GPIO.input(pin)
+            
+            if state== GPIO.HIGH : 
+                current_pos = (count)
+                return render_template('index.html', pin_pos= plat_pos[current_pos])
+            count= count+1
+            time.sleep(0.8)
+            
+        
+        return render_template('index.html', pin_pos= 'PLEASE RETRY')   
+    
+    # Rotate Platform
+    
+    @app.route('/move_platform', methods=['GET','POST'])
+    def move_platform():
+         
+        global current_pos
+        target_pos = request.form['motorposition']
+        target_position= int(target_pos)
+        print (current_pos)
+        print (target_position)
+        
+        #Activate all the sensor relays
+        GPIO.output(gpio_sensor_activ,0)
+           
+        while target_position > current_pos:
+             
+            GPIO.output(gpio_motor_dir, GPIO.HIGH)
+            GPIO.output(gpio_motor_clock, GPIO.HIGH)
+            time.sleep(pulse_width)
+            GPIO.output(gpio_motor_clock, GPIO.LOW)
+            time.sleep(period - pulse_width)
+    
+            GPIO.setup(gpio_sense_in[target_position-1], GPIO.IN, pull_up_down=GPIO.PUD_UP) 
+            state = GPIO.input(gpio_sense_in[target_position-1])
+            
+            if state== GPIO.HIGH :  
+                
+                GPIO.output(gpio_motor_clock, GPIO.LOW)
+                GPIO.output(gpio_sensor_activ,GPIO.HIGH)
+                return render_template('index.html', pin_pos= plat_pos[target_position])
+            
+        while target_position < current_pos:
+           
+            GPIO.output(gpio_motor_dir, GPIO.LOW)
+            GPIO.output(gpio_motor_clock, GPIO.HIGH)
+            time.sleep(pulse_width)
+            GPIO.output(gpio_motor_clock, GPIO.LOW)
+            time.sleep(period - pulse_width)
+        
+            GPIO.setup(gpio_sense_in[target_position-1], GPIO.IN, pull_up_down=GPIO.PUD_UP) 
+            state = GPIO.input(gpio_sense_in[target_position-1])
+            
+            if state== GPIO.HIGH :  
+                
+                GPIO.output(gpio_motor_clock, GPIO.LOW)
+                GPIO.output(gpio_sensor_activ,GPIO.HIGH)
+                return render_template('index.html', pin_pos= plat_pos[target_position])
+             
+    
+        while target_position == current_pos:
+            
+            GPIO.output(gpio_motor_clock, GPIO.LOW)
+            GPIO.output(gpio_sensor_activ,GPIO.HIGH)  
+            break       
+        return render_template('index.html', pin_pos= plat_pos[target_position])  
+       
+        
+    @app.route('/stop',  methods=['GET','POST'])
+    def stop(): 
+    
+        GPIO.output(gpio_motor_clock, GPIO.LOW)
+        GPIO.output(gpio_sensor_activ,GPIO.HIGH)
+        return render_template('index.html')
+    
+    
+    if __name__ == '__main__':
+        try:
+            # Run the Flask app
+            app.run(host='10.10.14.63')
+        finally:
+            GPIO.cleanup()  # Clean up GPIO settings when the app shuts down
+    
+    
+        const year = document.getElementById('cyear');
+        year.innerHTML = new Date().getFullYear();
+    });
+</script>
+
+<script>
+    var dt = new Date();
+    document.getElementById('date-time').innerHTML=dt;
+</script>
+
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <link rel="shortcut icon" type="x-icon" href="../static/sinplogo.ico">
+    <script src="https://kit.fontawesome.com/4a3b60632f.js" crossorigin="anonymous"></script>
+    <title>PLATFORM POSITION - FRENA</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fff7c7;
+            line-height: 1.6;
+            font-size: 20PX;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            background-color: rgb(14, 14, 15);
+            padding: 10px;
+        }
+
+        header img {
+            height: 50px;
+            flex: 1;
+            max-width: 100px;
+            margin: 5px;
+        }
+
+        header h2,
+        header h3 {
+            text-align: center;
+            flex: 2 1 300px;
+            margin: 5px;
+        
+        }
+
+        .container {
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .column {
+            flex: 1 1 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .column img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        form {
+            text-align: center;
+            
+            
+        }
+        .button1,
+        input[type="submit"] {
+            background-color: red;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            border-radius: 10px;
+        }
+
+        button,
+        input[type="submit"] {
+            background-color: #17de0b;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            border-radius: 10px;
+        }
+
+        button:hover,
+        input[type="submit"]:hover {
+            background-color: #f44336;
+        }
+
+        select {
+            width: 100%;
+            padding: 5px;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: orange;
+            padding: 10px;
+        }
+
+        .emergency-contacts {
+            background-color: #ddd;
+            padding: 10px;
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 1.0rem;
+            
+        }
+
+        @media (min-width: 768px) {
+            .column {
+                flex: 1;
+            }
+        }
+        td {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <table style="width: 100%; height: 50px; table-layout: auto;">
+        <tr>
+            <td style="width: 70px; height: 50px;" ><img src="../static/sinplogoAAA.png" title="Sinp" style="width: auto; height: 50px;"></td>
+            <td style="width: 140px; height: 50px;" ><img src="../static/azadikaamrit-removebg-preview.png" title="Sinp" style="width: auto; height: 50px;"></td>
+            <td style="max-width:1000px; height: 50px; text-align: center">
+                <h2 style="font-family: Helvetica; font-size: 1.7em ; color: #4865f8">Facility for Research in Experimental Nuclear Astrophysics</h2>
+                <em><h3 style="font-family: Helvetica; font-size: 1.2em ; color: #008000" class="double"> FRENA - PLATFORM PORTAL</h3></em></td>
+            <td style="width: 70px; height: 50px;" ><img src="../static/frenalogo-removebg-preview.png" title="Sinp" style="width: auto; height: 50px;"></td>
+            <td style="width: 70px; height: 50px;" ><img src="../static/DAEOLOGOAAA.png" title="Sinp" style="width: auto; height: 50px;"></td>
+        </tr>
+    </table>
+    
+</header>
+<center>
+<div class="container">
+    <div class="column">
+      <h3><em><u>PLATFORM  REPRESENTATION</u></em></h3>
+        <img src="../static/PLATFORM IMAGE.png" width="500" height="500" alt="Platform Representation">
+    </div>
+    
+
+    <div class="column">
+        <img src="../static/platform99.jpg" width="800" height="500" alt="Platform Control"><br>
+    
+        <table style=" width:100%;  table-layout: auto; border-collapse: collapse;" border="2px">
+        <tr>
+            <td width="50%" style="background-color:rgb(145, 205, 255);">
+                <form action="/initialize" method="post">
+                    <button type="submit" style="background-color: #3652f4;"><i class="fa-solid fa-circle-play"></i> INITIALIZE</button>
+                </form>
+            </td>
+            
+            <td width="50%" colspan="2" style="background-color: rgb(145, 205, 255);">
+                <form action="/stop" method="post">
+                    <button type="submit" style="background-color: #f44336;"><i class="fa-solid fa-triangle-exclamation"></i>  EMERGENCY STOP <i class="fa-solid fa-triangle-exclamation"></i></button>
+                </form>
+            </td>
+        </tr>
+    
+        <tr>
+                <td width="100%" colspan="3" style="height: 50px; background-color: #affdab;">
+                    <label><i class="fa-solid fa-gears"></i> CURRENT PLATFORM POSITION: </label>  {{pin_pos}}
+                </td>
+        </tr>
+        
+        <tr>
+                <td  width="50%" style="background-color: #facdf8;">
+                    <label><i class="fa-solid fa-gear"></i> TARGET PLATFORM POSITION</label>
+                </td>
+                <td  width="20%" style="background-color: #facdf8;">
+                    <form action="/move_platform" method="post">
+                        
+                        <select id="motorposition"  width="auto" name="motorposition" required ><optgroup>
+                            
+                            <option value="1" style="color: black">Pos 1 - 0° </option>
+                            <option value="2" style="color: black">Pos 2 - 15° </option>
+                            <option value="3" style="color: black">Pos 3 - 30° </option>
+                            <option value="4" style="color: black">Pos 4 - 45° </option>
+                            <option value="5" style="color: black">Pos 5 - 60° </option>
+                            <option value="6" style="color: black">Pos 6 - 75° </option>
+                            <option value="7" style="color: black">Pos 7 - 90° </option>
+                            <option value="8" style="color: black">Pos 8 - 105° </option>
+                            <option value="9" style="color: black">Pos 9 - 120° </option>
+                           
+                            
+                        </optgroup>
+                </td>
+                <td width="30%" style="background-color: #facdf8;">       
+                        <input type="submit" value="START MOVEMENT">
+                    </form>
+                </td>
+            </tr>
+        </table>
+    
+        
+    </div>
+</div></center>
+
+<div class="emergency-contacts">
+    <p style="color: blue;"><i class="fa-solid fa-tty"></i> Emergency Contacts: <i class="fa-sharp fa-solid fa-computer"></i> HPU: 4670/4671 | <i class="fa-solid fa-fire"></i>  Fire: 4004 | <i class="fa-solid fa-person-military-pointing"></i>  Security: 4000/4001/4002 | <i class="fa-sharp fa-solid fa-bolt"></i>  Electrical: 1124 | <i class="fa-solid fa-fan"></i><i class="fa-solid fa-wind"></i>  AC Maintenance: 4031</p>
+</div>
+
+<footer>
+    <p>Copyright &copy; <span id="cyear"></span> - FRENA</p>
+</footer>
+
+<script>
+    document.getElementById('cyear').textContent = new Date().getFullYear();
+</script>
+
+</body>
+
+</html>
